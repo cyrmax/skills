@@ -8,6 +8,7 @@
 
 ## Skill format and compatibility
 
+- Store each skill and its supporting files in `skills/<name>/`. These are distribution sources, not project-local skills. Do not use `.agents/skills/` or `.coddy/skills/`, which enable automatic discovery in this checkout.
 - Use the [Agent Skills specification](https://agentskills.io/specification) as the shared format. The current stable release of [Coddy Agent](https://coddy.dev/docs/features/skills) is the primary target.
 - Prefer instructions and resources that also work in other harnesses that support Agent Skills. Avoid relying on harness-specific extensions, commands, or tool names when a portable approach works. Document any required harness-specific features.
 
