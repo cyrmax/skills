@@ -1,6 +1,8 @@
 ---
 name: independent-council
 description: "Convene a council of independent experts to resolve an open decision. Use only when the user explicitly asks to convene a council or directly invokes this skill. Do not infer a council request from a difficult decision, a request for independent reviews, or other parallel work."
+metadata:
+  version: "1.0.0"
 ---
 
 # Independent council
